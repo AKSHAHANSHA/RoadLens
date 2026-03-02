@@ -1,0 +1,26 @@
+# Massachusetts Roads Dataset — Road Extraction Pipeline
+# Python 3.10+  |  CPU-only (Intel Core i7, no GPU)
+#
+# Install order:
+#   1. pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+#   2. pip install -r requirements.txt
+
+# ── Deep learning ──────────────────────────────────────────────────────────────
+torch==2.2.2               # CPU build installed separately (see above)
+torchvision==0.17.2
+torchaudio==2.2.2
+segmentation-models-pytorch==0.3.3   # smp.Unet + EfficientNet-B0 backbone
+
+# ── Image processing ───────────────────────────────────────────────────────────
+opencv-python==4.9.0.80
+patchify==0.2.3
+albumentations==1.4.3
+Pillow==10.3.0
+
+# ── Visualisation ──────────────────────────────────────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# ── Data & utilities ───────────────────────────────────────────────────────────
+numpy==1.26.4
+tqdm==4.66.2

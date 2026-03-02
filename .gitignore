@@ -1,0 +1,27 @@
+# Dataset
+tiff/
+data/
+patches/
+
+# Virtual environments
+road_env/
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Models
+*.pth
+*.pt
+*.onnx
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
