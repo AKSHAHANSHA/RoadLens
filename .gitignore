@@ -25,3 +25,9 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+.claude/
+unet-road-segmentation-pytorch.ipynb
+generate_technical_doc.py
+website_build.txt
+instruction.txt
